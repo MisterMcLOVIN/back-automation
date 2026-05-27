@@ -1,12 +1,12 @@
-package tests;
-
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import data.dataproviders.UserDataProvider;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import models.User;
 import org.testng.Assert;
 import org.testng.annotations.Test;
+import utils.BaseTest;
 
 import java.util.Map;
 

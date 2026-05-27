@@ -1,4 +1,4 @@
-package tests;
+package utils;
 
 import com.github.tomakehurst.wiremock.client.WireMock;
 import io.restassured.RestAssured;
@@ -8,7 +8,6 @@ import io.restassured.specification.RequestSpecification;
 import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeSuite;
-import utils.DatabaseUtils;
 import wiremock.WireMockStubs;
 
 public class BaseTest {
